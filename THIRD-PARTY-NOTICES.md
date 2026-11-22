@@ -88,7 +88,7 @@ This notice does not claim that the paper's software source code is included in 
 
 ## 3. Algorithmic References and Inspirations
 
-The following projects were consulted during the development of USS-VisualEngine and its earlier NeuralFusion implementations.
+The following projects were consulted during the development of USS-VisualEngine and its earlier development stages.
 
 They are acknowledged as technical and algorithmic references. Their inclusion here does not mean that their original shader source code or assets are distributed as part of USS-VisualEngine.
 
