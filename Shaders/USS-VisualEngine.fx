@@ -85,19 +85,19 @@ uniform bool EnableDetailReconstruction <
 uniform float DetailAmount <
     ui_type = "slider";
     ui_label = "Detail Reconstruction Strength";
-    ui_min = 0.0; ui_max = 5.0; ui_step = 0.05;
+    ui_min = 0.0; ui_max = 65.0; ui_step = 0.05;
 > = 1.00;
 
 uniform float DetailRadius <
     ui_type = "slider";
     ui_label = "Detail Radius";
-    ui_min = 0.5; ui_max = 5.5; ui_step = 0.1;
+    ui_min = 0.5; ui_max = 15.5; ui_step = 0.1;
 > = 1.00;
 
 uniform float NoiseThreshold <
     ui_type = "slider";
     ui_label = "Noise Suppression";
-    ui_min = 0.0; ui_max = 0.05; ui_step = 0.0001;
+    ui_min = 0.0; ui_max = 0.05; ui_step = 0.001;
 > = 0.014;
 
 uniform float EdgeProtection <
@@ -189,7 +189,7 @@ uniform float AOIntensity <
 uniform float AORadius <
     ui_type = "slider";
     ui_label = "AO Radius";
-    ui_min = 0.5; ui_max = 1500.0; ui_step = 0.1;
+    ui_min = 0.1; ui_max = 1500.0; ui_step = 0.1;
 > = 150.00;
 
 uniform float AOTemporalWeight <
@@ -201,7 +201,7 @@ uniform float AOTemporalWeight <
 uniform bool EnableAOTemporal <
     ui_label = "Enable AO Temporal History";
     ui_category = "Ambient Occlusion";
-> = false;
+> = true;
 
 // New final-image controls. Neutral values leave the image unchanged.
 uniform float SaturationStrength <
@@ -267,7 +267,7 @@ uniform float ColorBrightness <
 uniform float ColorContrast <
     ui_type = "slider";
     ui_label = "Contrast";
-    ui_min = 0.50; ui_max = 3.00; ui_step = 0.01;
+    ui_min = 0.25; ui_max = 3.00; ui_step = 0.01;
     ui_category = "Color Engine";
 > = 1.00;
 
@@ -281,7 +281,7 @@ uniform float GlobalHueShift <
 uniform float WhiteLevel <
     ui_type = "slider";
     ui_label = "White / Highlight Level";
-    ui_min = 0.50; ui_max = 2.00; ui_step = 0.01;
+    ui_min = 0.25; ui_max = 3.00; ui_step = 0.01;
     ui_category = "Color Engine";
 > = 1.00;
 
@@ -333,7 +333,7 @@ uniform int ColorVisionMode <
 uniform float ColorVisionStrength <
     ui_type = "slider";
     ui_label = "Color Vision Strength";
-    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
     ui_category = "Color Vision";
 > = 1.0;
 
@@ -373,7 +373,7 @@ uniform bool EnableSSR <
 uniform float SSRIntensity <
     ui_type = "slider";
     ui_label = "Reflection Intensity";
-    ui_min = 0.0; ui_max = 8.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 16.0; ui_step = 0.01;
     ui_category = "Screen-Space Reflections";
 > = 0.65;
 
@@ -387,21 +387,21 @@ uniform int SSRQuality <
 uniform float SSRMaxDistance <
     ui_type = "slider";
     ui_label = "Maximum Ray Distance";
-    ui_min = 5.0; ui_max = 150.0; ui_step = 1.0;
+    ui_min = 1.0; ui_max = 350.0; ui_step = 1.0;
     ui_category = "Screen-Space Reflections";
 > = 55.0;
 
 uniform float SSRThickness <
     ui_type = "slider";
     ui_label = "Ray Thickness";
-    ui_min = 0.05; ui_max = 5.0; ui_step = 0.05;
+    ui_min = 0.05; ui_max = 12.0; ui_step = 0.05;
     ui_category = "Screen-Space Reflections";
 > = 0.45;
 
 uniform float SSRFieldOfView <
     ui_type = "slider";
     ui_label = "Approximate Vertical FOV";
-    ui_min = 40.0; ui_max = 120.0; ui_step = 0.5;
+    ui_min = 30.0; ui_max = 180.0; ui_step = 0.5;
     ui_category = "Screen-Space Reflections";
 > = 70.0;
 
@@ -460,70 +460,70 @@ uniform bool EnableUSSXTemporal <
 uniform float USSX_ReconstructionStrength <
     ui_type = "slider";
     ui_label = "Reconstruction Strength";
-    ui_min = 0.0; ui_max = 250.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 120.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_SubpixelCoverageStrength <
     ui_type = "slider";
     ui_label = "Subpixel Coverage Strength";
-    ui_min = 0.0; ui_max = 250.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 22.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_RGBReconstruction <
     ui_type = "slider";
     ui_label = "RGB Reconstruction";
-    ui_min = 0.0; ui_max = 250.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 24.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_ChromaPreservation <
     ui_type = "slider";
     ui_label = "Chroma Preservation";
-    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_EdgeSensitivity <
     ui_type = "slider";
     ui_label = "Edge Sensitivity";
-    ui_min = 0.0; ui_max = 5.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 7.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_DirectionalContinuity <
     ui_type = "slider";
     ui_label = "Directional Continuity";
-    ui_min = 0.0; ui_max = 5.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 6.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0.85;
 
 uniform float USSX_TemporalStability <
     ui_type = "slider";
     ui_label = "Temporal Stability";
-    ui_min = 0.0; ui_max = 3.5; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 15.5; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0.20;
 
 uniform float USSX_TemporalColorThreshold <
     ui_type = "slider";
     ui_label = "Temporal Color Threshold";
-    ui_min = 0.01; ui_max = 9.25; ui_step = 0.005;
+    ui_min = 0.01; ui_max = 10.25; ui_step = 0.005;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0.08;
 
 uniform float USSX_HistorySearchRadius <
     ui_type = "slider";
     ui_label = "History Search Radius";
-    ui_min = 1.0; ui_max = 15.0; ui_step = 0.5;
+    ui_min = 1.0; ui_max = 18.0; ui_step = 0.5;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 15.0;
 
 uniform float USSX_AntiRinging <
     ui_type = "slider";
     ui_label = "Anti-Ringing";
-    ui_min = 0.0; ui_max = 9.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 100.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0.75;
 
@@ -534,6 +534,47 @@ uniform int USSX_DebugView <
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0;
 
+// Automatic HUD protection. No manual rectangles or per-game coordinate setup.
+// This is a conservative screen-space heuristic, not access to the game's UI layer.
+uniform bool EnableHUDProtection <
+    ui_label = "Automatic HUD Protection";
+    ui_category = "HUD Protection";
+> = true;
+
+uniform float HUDDetectionStrength <
+    ui_type = "slider";
+    ui_label = "HUD Detection Strength";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "HUD Protection";
+> = 0.80;
+
+uniform float HUDTemporalThreshold <
+    ui_type = "slider";
+    ui_label = "HUD Motion Threshold";
+    ui_min = 0.001; ui_max = 0.10; ui_step = 0.001;
+    ui_category = "HUD Protection";
+> = 0.025;
+
+uniform float HUDEdgeSensitivity <
+    ui_type = "slider";
+    ui_label = "HUD Fine-Edge Sensitivity";
+    ui_min = 0.25; ui_max = 3.0; ui_step = 0.01;
+    ui_category = "HUD Protection";
+> = 1.00;
+
+uniform float HUDScreenEdgeBias <
+    ui_type = "slider";
+    ui_label = "HUD Screen-Edge Bias";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "HUD Protection";
+> = 0.85;
+
+uniform float HUDCenterBias <
+    ui_type = "slider";
+    ui_label = "HUD Center Reticle Bias";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "HUD Protection";
+> = 0.95;
 
 // Runtime-provided values used for frame-rate independent exposure and grain.
 uniform float FrameTime < source = "frametime"; >;
@@ -2482,4 +2523,3 @@ technique USS_VisualFusion_1_10
         RenderTarget = USS110_HUDColorHistory;
     }
 }
-
