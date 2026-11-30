@@ -1,6 +1,5 @@
 #include "ReShade.fxh"
 
-
 // ============================================================================
 // USS-VisualEngine - Unified Color, Bloom and Screen-Space Reflection Engine
 // Automatic HUD guard, precision bloom, depth-aware AO and temporal subpixel reconstruction
@@ -47,9 +46,7 @@
 //   medical diagnostic or guaranteed accessibility correction.
 // ============================================================================
 
-
 // ------------------------------ UI ------------------------------------------
-
 
 uniform bool EnableLocalContrast <
     ui_label = "Enable Local Contrast";
