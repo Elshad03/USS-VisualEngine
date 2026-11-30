@@ -59,25 +59,25 @@ uniform bool EnableLocalContrast <
 uniform float LC_Strength <
     ui_type = "slider";
     ui_label = "Local Contrast Strength";
-    ui_min = 0.0; ui_max = 2.5; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 3.5; ui_step = 0.001;
 > = 1.00;
 
 uniform float LC_KernelShape <
     ui_type = "slider";
     ui_label = "Local Contrast Scale";
-    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 4.0; ui_step = 0.001;
 > = 1.00;
 
 uniform float LC_HighlightShadow <
     ui_type = "slider";
     ui_label = "Highlight / Shadow Detail";
-    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 2.0; ui_step = 0.001;
 > = 1.00;
 
 uniform float HDRContrast <
     ui_type = "slider";
     ui_label = "HDR Contrast";
-    ui_min = 0.50; ui_max = 2.00; ui_step = 0.01;
+    ui_min = 0.50; ui_max = 3.00; ui_step = 0.001;
 > = 1.00;
 
 uniform bool EnableDetailReconstruction <
@@ -88,31 +88,31 @@ uniform bool EnableDetailReconstruction <
 uniform float DetailAmount <
     ui_type = "slider";
     ui_label = "Detail Reconstruction Strength";
-    ui_min = 0.0; ui_max = 50.0; ui_step = 0.05;
+    ui_min = 0.0; ui_max = 1350.0; ui_step = 0.05;
 > = 1.00;
 
 uniform float DetailRadius <
     ui_type = "slider";
     ui_label = "Detail Radius";
-    ui_min = 0.5; ui_max = 15.5; ui_step = 0.1;
+    ui_min = 0.5; ui_max = 18.5; ui_step = 0.1;
 > = 1.00;
 
 uniform float NoiseThreshold <
     ui_type = "slider";
     ui_label = "Noise Suppression";
-    ui_min = 0.0; ui_max = 0.05; ui_step = 0.001;
+    ui_min = 0.0; ui_max = 0.85; ui_step = 0.001;
 > = 0.014;
 
 uniform float EdgeProtection <
     ui_type = "slider";
     ui_label = "Edge Protection";
-    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 4.0; ui_step = 0.01;
 > = 0.200;
 
 uniform float DetailLimit <
     ui_type = "slider";
     ui_label = "Detail Overshoot Limit";
-    ui_min = 0.01; ui_max = 1.50; ui_step = 0.005;
+    ui_min = 0.01; ui_max = 12.50; ui_step = 0.005;
 > = 0.45;
 
 uniform float HDRBloomThreshold <
@@ -130,19 +130,19 @@ uniform float HDRBloomIntensity <
 uniform float MagicBloomIntensity <
     ui_type = "slider";
     ui_label = "Magic Bloom Intensity";
-    ui_min = 0.0; ui_max = 5.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 12.0; ui_step = 0.01;
 > = 2.00;
 
 uniform float MagicBloomCurve <
     ui_type = "slider";
     ui_label = "Magic Bloom Curve";
-    ui_min = 0.5; ui_max = 5.0; ui_step = 0.05;
+    ui_min = 0.5; ui_max = 12.0; ui_step = 0.05;
 > = 1.00;
 
 uniform float BloomSpread <
     ui_type = "slider";
     ui_label = "Bloom Spread";
-    ui_min = 0.5; ui_max = 3.0; ui_step = 0.05;
+    ui_min = 0.5; ui_max = 12.0; ui_step = 0.05;
 > = 1.00;
 
 uniform bool AutoExposure <
@@ -181,12 +181,12 @@ uniform int DebugMode <
 
 uniform bool EnableAO <
     ui_label = "Ambient Occlusion";
-> = true;
+> = false;
 
 uniform float AOIntensity <
     ui_type = "slider";
     ui_label = "AO Intensity";
-    ui_min = 0.0; ui_max = 15.0; ui_step = 0.05;
+    ui_min = 0.0; ui_max = 18.0; ui_step = 0.05;
 > = 3.00;
 
 uniform float AORadius <
@@ -198,7 +198,7 @@ uniform float AORadius <
 uniform float AOTemporalWeight <
     ui_type = "slider";
     ui_label = "AO Temporal Stability";
-    ui_min = 0.0; ui_max = 2.00; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 4.00; ui_step = 0.01;
 > = 0.95;
 
 uniform bool EnableAOTemporal <
@@ -463,56 +463,56 @@ uniform bool EnableUSSXTemporal <
 uniform float USSX_ReconstructionStrength <
     ui_type = "slider";
     ui_label = "Reconstruction Strength";
-    ui_min = 0.0; ui_max = 120.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 240.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_SubpixelCoverageStrength <
     ui_type = "slider";
     ui_label = "Subpixel Coverage Strength";
-    ui_min = 0.0; ui_max = 22.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 220.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_RGBReconstruction <
     ui_type = "slider";
     ui_label = "RGB Reconstruction";
-    ui_min = 0.0; ui_max = 24.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 240.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_ChromaPreservation <
     ui_type = "slider";
     ui_label = "Chroma Preservation";
-    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 9.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_EdgeSensitivity <
     ui_type = "slider";
     ui_label = "Edge Sensitivity";
-    ui_min = 0.0; ui_max = 7.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 8.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 1.0;
 
 uniform float USSX_DirectionalContinuity <
     ui_type = "slider";
     ui_label = "Directional Continuity";
-    ui_min = 0.0; ui_max = 6.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 7.0; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0.85;
 
 uniform float USSX_TemporalStability <
     ui_type = "slider";
     ui_label = "Temporal Stability";
-    ui_min = 0.0; ui_max = 15.5; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 18.5; ui_step = 0.01;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0.20;
 
 uniform float USSX_TemporalColorThreshold <
     ui_type = "slider";
     ui_label = "Temporal Color Threshold";
-    ui_min = 0.01; ui_max = 10.25; ui_step = 0.005;
+    ui_min = 0.01; ui_max = 18.25; ui_step = 0.005;
     ui_category = "USS X - Subpixel Reconstruction";
 > = 0.08;
 
@@ -547,7 +547,7 @@ uniform bool EnableHUDProtection <
 uniform float HUDDetectionStrength <
     ui_type = "slider";
     ui_label = "HUD Detection Strength";
-    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 4.0; ui_step = 0.01;
     ui_category = "HUD Protection";
 > = 0.80;
 
@@ -561,21 +561,21 @@ uniform float HUDTemporalThreshold <
 uniform float HUDEdgeSensitivity <
     ui_type = "slider";
     ui_label = "HUD Fine-Edge Sensitivity";
-    ui_min = 0.25; ui_max = 3.0; ui_step = 0.01;
+    ui_min = 0.25; ui_max = 12.0; ui_step = 0.01;
     ui_category = "HUD Protection";
 > = 1.00;
 
 uniform float HUDScreenEdgeBias <
     ui_type = "slider";
     ui_label = "HUD Screen-Edge Bias";
-    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 10.0; ui_step = 0.01;
     ui_category = "HUD Protection";
 > = 0.85;
 
 uniform float HUDCenterBias <
     ui_type = "slider";
     ui_label = "HUD Center Reticle Bias";
-    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 10.0; ui_step = 0.01;
     ui_category = "HUD Protection";
 > = 0.95;
 
