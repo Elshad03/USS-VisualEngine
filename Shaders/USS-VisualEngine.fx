@@ -59,25 +59,25 @@ uniform bool EnableLocalContrast <
 uniform float LC_Strength <
     ui_type = "slider";
     ui_label = "Local Contrast Strength";
-    ui_min = 0.0; ui_max = 3.5; ui_step = 0.001;
+    ui_min = 0.0; ui_max = 2.5; ui_step = 0.01;
 > = 1.00;
 
 uniform float LC_KernelShape <
     ui_type = "slider";
     ui_label = "Local Contrast Scale";
-    ui_min = 0.0; ui_max = 4.0; ui_step = 0.001;
+    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
 > = 1.00;
 
 uniform float LC_HighlightShadow <
     ui_type = "slider";
     ui_label = "Highlight / Shadow Detail";
-    ui_min = 0.0; ui_max = 2.0; ui_step = 0.001;
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
 > = 1.00;
 
 uniform float HDRContrast <
     ui_type = "slider";
     ui_label = "HDR Contrast";
-    ui_min = 0.50; ui_max = 3.00; ui_step = 0.001;
+    ui_min = 0.50; ui_max = 2.00; ui_step = 0.01;
 > = 1.00;
 
 uniform bool EnableDetailReconstruction <
@@ -88,31 +88,31 @@ uniform bool EnableDetailReconstruction <
 uniform float DetailAmount <
     ui_type = "slider";
     ui_label = "Detail Reconstruction Strength";
-    ui_min = 0.0; ui_max = 1350.0; ui_step = 0.05;
+    ui_min = 0.0; ui_max = 5.0; ui_step = 0.05;
 > = 1.00;
 
 uniform float DetailRadius <
     ui_type = "slider";
     ui_label = "Detail Radius";
-    ui_min = 0.5; ui_max = 18.5; ui_step = 0.1;
+    ui_min = 0.5; ui_max = 5.5; ui_step = 0.1;
 > = 1.00;
 
 uniform float NoiseThreshold <
     ui_type = "slider";
     ui_label = "Noise Suppression";
-    ui_min = 0.0; ui_max = 0.85; ui_step = 0.001;
+    ui_min = 0.0; ui_max = 0.05; ui_step = 0.0001;
 > = 0.014;
 
 uniform float EdgeProtection <
     ui_type = "slider";
     ui_label = "Edge Protection";
-    ui_min = 0.0; ui_max = 4.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
 > = 0.200;
 
 uniform float DetailLimit <
     ui_type = "slider";
     ui_label = "Detail Overshoot Limit";
-    ui_min = 0.01; ui_max = 12.50; ui_step = 0.005;
+    ui_min = 0.01; ui_max = 1.50; ui_step = 0.005;
 > = 0.45;
 
 uniform float HDRBloomThreshold <
@@ -130,19 +130,19 @@ uniform float HDRBloomIntensity <
 uniform float MagicBloomIntensity <
     ui_type = "slider";
     ui_label = "Magic Bloom Intensity";
-    ui_min = 0.0; ui_max = 12.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 5.0; ui_step = 0.01;
 > = 2.00;
 
 uniform float MagicBloomCurve <
     ui_type = "slider";
     ui_label = "Magic Bloom Curve";
-    ui_min = 0.5; ui_max = 12.0; ui_step = 0.05;
+    ui_min = 0.5; ui_max = 5.0; ui_step = 0.05;
 > = 1.00;
 
 uniform float BloomSpread <
     ui_type = "slider";
     ui_label = "Bloom Spread";
-    ui_min = 0.5; ui_max = 12.0; ui_step = 0.05;
+    ui_min = 0.5; ui_max = 3.0; ui_step = 0.05;
 > = 1.00;
 
 uniform bool AutoExposure <
@@ -181,30 +181,30 @@ uniform int DebugMode <
 
 uniform bool EnableAO <
     ui_label = "Ambient Occlusion";
-> = false;
+> = true;
 
 uniform float AOIntensity <
     ui_type = "slider";
     ui_label = "AO Intensity";
-    ui_min = 0.0; ui_max = 18.0; ui_step = 0.05;
+    ui_min = 0.0; ui_max = 15.0; ui_step = 0.05;
 > = 3.00;
 
 uniform float AORadius <
     ui_type = "slider";
     ui_label = "AO Radius";
-    ui_min = 0.1; ui_max = 1500.0; ui_step = 0.1;
+    ui_min = 0.5; ui_max = 1500.0; ui_step = 0.1;
 > = 150.00;
 
 uniform float AOTemporalWeight <
     ui_type = "slider";
     ui_label = "AO Temporal Stability";
-    ui_min = 0.0; ui_max = 4.00; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 2.00; ui_step = 0.01;
 > = 0.95;
 
 uniform bool EnableAOTemporal <
     ui_label = "Enable AO Temporal History";
     ui_category = "Ambient Occlusion";
-> = true;
+> = false;
 
 // New final-image controls. Neutral values leave the image unchanged.
 uniform float SaturationStrength <
@@ -270,7 +270,7 @@ uniform float ColorBrightness <
 uniform float ColorContrast <
     ui_type = "slider";
     ui_label = "Contrast";
-    ui_min = 0.25; ui_max = 3.00; ui_step = 0.01;
+    ui_min = 0.50; ui_max = 3.00; ui_step = 0.01;
     ui_category = "Color Engine";
 > = 1.00;
 
@@ -284,7 +284,7 @@ uniform float GlobalHueShift <
 uniform float WhiteLevel <
     ui_type = "slider";
     ui_label = "White / Highlight Level";
-    ui_min = 0.25; ui_max = 3.00; ui_step = 0.01;
+    ui_min = 0.50; ui_max = 2.00; ui_step = 0.01;
     ui_category = "Color Engine";
 > = 1.00;
 
@@ -292,6 +292,250 @@ uniform bool EnableSelectiveColor <
     ui_label = "Enable Selective Color";
     ui_category = "Selective Color";
 > = true;
+
+// Per-range values are hue offset (degrees), saturation multiplier and value multiplier.
+// 0 / 1 / 1 are neutral for every range.
+uniform float RedHue < ui_type = "slider";ui_label = "Red Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Red"; > = 0.0;
+uniform float RedSaturation < ui_type = "slider";ui_label = "Red Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Red"; > = 1.0;
+uniform float RedValue < ui_type = "slider";ui_label = "Red Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Red"; > = 1.0;
+uniform float OrangeHue < ui_type = "slider";ui_label = "Orange Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Orange"; > = 0.0;
+uniform float OrangeSaturation < ui_type = "slider";ui_label = "Orange Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Orange"; > = 1.0;
+uniform float OrangeValue < ui_type = "slider";ui_label = "Orange Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Orange"; > = 1.0;
+uniform float YellowHue < ui_type = "slider";ui_label = "Yellow Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Yellow"; > = 0.0;
+uniform float YellowSaturation < ui_type = "slider";ui_label = "Yellow Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Yellow"; > = 1.0;
+uniform float YellowValue < ui_type = "slider";ui_label = "Yellow Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Yellow"; > = 1.0;
+uniform float GreenHue < ui_type = "slider";ui_label = "Green Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Green"; > = 0.0;
+uniform float GreenSaturation < ui_type = "slider";ui_label = "Green Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Green"; > = 1.0;
+uniform float GreenValue < ui_type = "slider";ui_label = "Green Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Green"; > = 1.0;
+uniform float CyanHue < ui_type = "slider";ui_label = "Cyan Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Cyan"; > = 0.0;
+uniform float CyanSaturation < ui_type = "slider";ui_label = "Cyan Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Cyan"; > = 1.0;
+uniform float CyanValue < ui_type = "slider";ui_label = "Cyan Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Cyan"; > = 1.0;
+uniform float BlueHue < ui_type = "slider";ui_label = "Blue Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Blue"; > = 0.0;
+uniform float BlueSaturation < ui_type = "slider";ui_label = "Blue Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Blue"; > = 1.0;
+uniform float BlueValue < ui_type = "slider";ui_label = "Blue Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Blue"; > = 1.0;
+uniform float PurpleHue < ui_type = "slider";ui_label = "Purple Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Purple"; > = 0.0;
+uniform float PurpleSaturation < ui_type = "slider";ui_label = "Purple Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Purple"; > = 1.0;
+uniform float PurpleValue < ui_type = "slider";ui_label = "Purple Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Purple"; > = 1.0;
+uniform float MagentaHue < ui_type = "slider";ui_label = "Magenta Hue"; ui_min = -45.0; ui_max = 45.0; ui_step = 0.1; ui_category = "Selective Color - Magenta"; > = 0.0;
+uniform float MagentaSaturation < ui_type = "slider";ui_label = "Magenta Saturation"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Magenta"; > = 1.0;
+uniform float MagentaValue < ui_type = "slider";ui_label = "Magenta Brightness"; ui_min = 0.0; ui_max = 2.0; ui_step = 0.01; ui_category = "Selective Color - Magenta"; > = 1.0;
+
+// Color-vision simulation and daltonization-style assistance are separate modes.
+uniform bool EnableColorVision <
+    ui_label = "Enable Color Vision Mode";
+    ui_category = "Color Vision";
+> = false;
+
+uniform int ColorVisionMode <
+    ui_type = "combo";
+    ui_label = "Color Vision Mode";
+    ui_items = "Off\0Protanopia Simulation\0Deuteranopia Simulation\0Tritanopia Simulation\0Protanopia Assist\0Deuteranopia Assist\0Tritanopia Assist\0";
+    ui_category = "Color Vision";
+> = 0;
+
+uniform float ColorVisionStrength <
+    ui_type = "slider";
+    ui_label = "Color Vision Strength";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "Color Vision";
+> = 1.0;
+
+// Eye-comfort processing is independent and disabled by default.
+uniform bool EnableEyeProtection <
+    ui_label = "Enable Eye Protection";
+    ui_category = "Eye Protection";
+> = false;
+
+uniform float EyeBlueReduction <
+    ui_type = "slider";
+    ui_label = "Blue Light Reduction";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "Eye Protection";
+> = 0.30;
+
+uniform float EyeWarmth <
+    ui_type = "slider";
+    ui_label = "Warmth";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "Eye Protection";
+> = 0.35;
+
+uniform float EyeHighlightLimit <
+    ui_type = "slider";
+    ui_label = "Highlight Comfort Limit";
+    ui_min = 0.50; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "Eye Protection";
+> = 0.90;
+
+// Screen-space reflections are experimental and disabled by default.
+uniform bool EnableSSR <
+    ui_label = "Enable Screen-Space Reflections";
+    ui_category = "Screen-Space Reflections";
+> = false;
+
+uniform float SSRIntensity <
+    ui_type = "slider";
+    ui_label = "Reflection Intensity";
+    ui_min = 0.0; ui_max = 8.0; ui_step = 0.01;
+    ui_category = "Screen-Space Reflections";
+> = 0.65;
+
+uniform int SSRQuality <
+    ui_type = "combo";
+    ui_label = "Ray March Quality";
+    ui_items = "Low - 12\0Medium - 24\0High - 40\0";
+    ui_category = "Screen-Space Reflections";
+> = 1;
+
+uniform float SSRMaxDistance <
+    ui_type = "slider";
+    ui_label = "Maximum Ray Distance";
+    ui_min = 5.0; ui_max = 150.0; ui_step = 1.0;
+    ui_category = "Screen-Space Reflections";
+> = 55.0;
+
+uniform float SSRThickness <
+    ui_type = "slider";
+    ui_label = "Ray Thickness";
+    ui_min = 0.05; ui_max = 5.0; ui_step = 0.05;
+    ui_category = "Screen-Space Reflections";
+> = 0.45;
+
+uniform float SSRFieldOfView <
+    ui_type = "slider";
+    ui_label = "Approximate Vertical FOV";
+    ui_min = 40.0; ui_max = 120.0; ui_step = 0.5;
+    ui_category = "Screen-Space Reflections";
+> = 70.0;
+
+uniform float SSRDepthScale <
+    ui_type = "slider";
+    ui_label = "Depth Scale / Far Plane";
+    ui_min = 100.0; ui_max = 5000.0; ui_step = 10.0;
+    ui_category = "Screen-Space Reflections";
+> = 1000.0;
+
+uniform float SSRSurfaceSmoothness <
+    ui_type = "slider";
+    ui_label = "Surface Smoothness Bias";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "Screen-Space Reflections";
+> = 0.70;
+
+uniform float SSRWetSurfaceBoost <
+    ui_type = "slider";
+    ui_label = "Wet Surface Boost";
+    ui_min = 0.0; ui_max = 2.0; ui_step = 0.01;
+    ui_category = "Screen-Space Reflections";
+> = 0.65;
+
+uniform float SSREdgeFade <
+    ui_type = "slider";
+    ui_label = "Screen Edge Fade";
+    ui_min = 0.0; ui_max = 0.5; ui_step = 0.01;
+    ui_category = "Screen-Space Reflections";
+> = 0.15;
+
+// Compact bloom radius is independent of the original BloomSpread control.
+uniform bool EnableBloom <
+    ui_label = "Enable Bloom";
+    ui_category = "Bloom";
+> = true;
+
+uniform float BloomRadius <
+    ui_type = "slider";
+    ui_label = "Bloom Radius";
+    ui_min = 0.01; ui_max = 3.00; ui_step = 0.01;
+    ui_category = "Bloom";
+> = 0.35;
+
+uniform bool EnableUSSX <
+    ui_label = "Enable USS X Subpixel Reconstruction";
+    ui_category = "USS X - Subpixel Reconstruction";
+    ui_category_toggle = true;
+> = true;
+
+uniform bool EnableUSSXTemporal <
+    ui_label = "Enable USS X Temporal T-2";
+    ui_category = "USS X - Subpixel Reconstruction";
+> = true;
+
+uniform float USSX_ReconstructionStrength <
+    ui_type = "slider";
+    ui_label = "Reconstruction Strength";
+    ui_min = 0.0; ui_max = 250.0; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 1.0;
+
+uniform float USSX_SubpixelCoverageStrength <
+    ui_type = "slider";
+    ui_label = "Subpixel Coverage Strength";
+    ui_min = 0.0; ui_max = 250.0; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 1.0;
+
+uniform float USSX_RGBReconstruction <
+    ui_type = "slider";
+    ui_label = "RGB Reconstruction";
+    ui_min = 0.0; ui_max = 250.0; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 1.0;
+
+uniform float USSX_ChromaPreservation <
+    ui_type = "slider";
+    ui_label = "Chroma Preservation";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 1.0;
+
+uniform float USSX_EdgeSensitivity <
+    ui_type = "slider";
+    ui_label = "Edge Sensitivity";
+    ui_min = 0.0; ui_max = 5.0; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 1.0;
+
+uniform float USSX_DirectionalContinuity <
+    ui_type = "slider";
+    ui_label = "Directional Continuity";
+    ui_min = 0.0; ui_max = 5.0; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 0.85;
+
+uniform float USSX_TemporalStability <
+    ui_type = "slider";
+    ui_label = "Temporal Stability";
+    ui_min = 0.0; ui_max = 3.5; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 0.20;
+
+uniform float USSX_TemporalColorThreshold <
+    ui_type = "slider";
+    ui_label = "Temporal Color Threshold";
+    ui_min = 0.01; ui_max = 9.25; ui_step = 0.005;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 0.08;
+
+uniform float USSX_HistorySearchRadius <
+    ui_type = "slider";
+    ui_label = "History Search Radius";
+    ui_min = 1.0; ui_max = 15.0; ui_step = 0.5;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 15.0;
+
+uniform float USSX_AntiRinging <
+    ui_type = "slider";
+    ui_label = "Anti-Ringing";
+    ui_min = 0.0; ui_max = 9.0; ui_step = 0.01;
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 0.75;
+
+uniform int USSX_DebugView <
+    ui_type = "combo";
+    ui_label = "USS X Debug View";
+    ui_items = "Normal\0Edge Confidence\0Direction Analysis\0Subpixel Coverage\0RGB Reconstruction\0Temporal Confidence\0";
+    ui_category = "USS X - Subpixel Reconstruction";
+> = 0;
 
 // Per-range values are hue offset (degrees), saturation multiplier and value multiplier.
 // 0 / 1 / 1 are neutral for every range.
