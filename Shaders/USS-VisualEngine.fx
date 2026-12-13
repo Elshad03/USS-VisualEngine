@@ -86,13 +86,13 @@ uniform float DetailAmount <
     ui_type = "slider";
     ui_label = "Detail Reconstruction Strength";
     ui_min = 0.0; ui_max = 65.0; ui_step = 0.05;
-> = 1.00;
+> = 1.20;
 
 uniform float DetailRadius <
     ui_type = "slider";
     ui_label = "Detail Radius";
-    ui_min = 0.5; ui_max = 15.5; ui_step = 0.1;
-> = 1.00;
+    ui_min = 0.0; ui_max = 15.5; ui_step = 0.01;
+> = 1.20;
 
 uniform float NoiseThreshold <
     ui_type = "slider";
@@ -109,13 +109,13 @@ uniform float EdgeProtection <
 uniform float DetailLimit <
     ui_type = "slider";
     ui_label = "Detail Overshoot Limit";
-    ui_min = 0.01; ui_max = 1.50; ui_step = 0.005;
+    ui_min = 0.005; ui_max = 2.50; ui_step = 0.005;
 > = 0.45;
 
 uniform float HDRBloomThreshold <
     ui_type = "slider";
     ui_label = "HDR Bloom Threshold";
-    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_min = 0.0; ui_max = 1.5; ui_step = 0.01;
 > = 0.90;
 
 uniform float HDRBloomIntensity <
